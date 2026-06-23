@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI代码Bug自动检测与修复系统</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>AI代码Bug自动检测与修复系统</h1>
+            <p class="subtitle">基于智谱AI(GLM) · Python代码缺陷自动检测 · 一键修复 · 错误分析记录</p>
+            <div class="api-status" id="apiStatus">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">检查中...</span>
+            </div>
+        </header>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 左侧：代码输入 -->
+            <section class="input-section">
+                <div class="section-header">
+                    <h2>代码输入</h2>
+                    <div class="input-actions">
+                        <select id="sampleSelect" class="select-btn">
+                            <option value="">选择示例代码...</option>
+                        </select>
+                        <label class="upload-btn">
+                            上传文件
+                            <input type="file" id="fileInput" accept=".py" hidden>
+                        </label>
+                        <button class="btn btn-secondary" id="clearBtn">清空</button>
+                    </div>
+                </div>
+                <textarea id="codeInput" class="code-editor" placeholder="在此粘贴Python代码，或从上方选择示例..." spellcheck="false"></textarea>
+                <div class="analyze-bar">
+                    <input type="text" id="codeName" class="code-name-input" placeholder="代码名称（可选）">
+                    <button class="btn btn-primary" id="analyzeBtn">
+                        <span id="analyzeBtnText">开始检测与修复</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- 右侧：结果展示 -->
+            <section class="result-section" id="resultSection" style="display:none;">
+                <div class="section-header">
+                    <h2>分析结果</h2>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary" id="historyBtn">历史记录</button>
+                        <button class="btn btn-secondary" id="exportBtn">导出记录表</button>
+                    </div>
+                </div>
+
+                <!-- 加载中 -->
+                <div class="loading" id="loadingBox" style="display:none;">
+                    <div class="spinner"></div>
+                    <p>AI正在分析代码中的Bug，请稍候...</p>
+                </div>
+
+                <!-- 错误提示 -->
+                <div class="error-box" id="errorBox" style="display:none;"></div>
+
+                <!-- 结果内容 -->
+                <div id="resultContent">
+                    <!-- 概要 -->
+                    <div class="result-summary" id="resultSummary"></div>
+
+                    <!-- Bug列表 -->
+                    <div class="bug-list" id="bugList"></div>
+
+                    <!-- 代码对比 -->
+                    <div class="code-compare" id="codeCompare"></div>
+                </div>
+            </section>
+
+            <!-- 空状态 -->
+            <section class="empty-state" id="emptyState">
+                <div class="empty-icon">🔧</div>
+                <p>提交代码后，AI将自动检测Bug并给出修复方案</p>
+                <p class="empty-hint">支持语法错误、逻辑错误、运行异常、多Bug综合检测</p>
+            </section>
+        </main>
+
+        <!-- 历史记录弹窗 -->
+        <div class="modal" id="historyModal" style="display:none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>历史分析记录</h3>
+                    <button class="close-btn" id="closeHistory">&times;</button>
+                </div>
+                <div class="modal-body" id="historyList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

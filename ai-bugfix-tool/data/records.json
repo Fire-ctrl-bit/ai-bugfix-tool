@@ -1,0 +1,312 @@
+[
+  {
+    "has_bugs": true,
+    "bug_count": 3,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第2行",
+        "description": "缺少冒号",
+        "cause": "Python中if和else语句后面需要跟冒号",
+        "fix_suggestion": "在if和else后面添加冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第3行",
+        "description": "缺少冒号",
+        "cause": "Python中if和else语句后面需要跟冒号",
+        "fix_suggestion": "在if和else后面添加冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第1行",
+        "description": "函数定义缺少冒号",
+        "cause": "Python中函数定义后需要跟冒号",
+        "fix_suggestion": "在函数定义后添加冒号"
+      }
+    ],
+    "fixed_code": "def is_even(n):\n    if n % 2 == 0:\n        return True\n    else:\n        return False\n\nprint(is_even(4))",
+    "summary": "本次共发现3个Bug，包含3个语法错误，已全部修复",
+    "original_code": "def is_even(n)\n    if n % 2 == 0\n        return True\n    else\n        return False\n\nprint(is_even(4))",
+    "code_name": "test_missing_colon",
+    "analyzed_at": "2026-06-23 15:28:41"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第8行",
+        "description": "缩进错误，多了一个空格",
+        "cause": "Python要求4个空格统一缩进，这里多了一个空格导致缩进不一致",
+        "fix_suggestion": "删除多余的缩进空格，改为标准4空格缩进"
+      }
+    ],
+    "fixed_code": "# 基础型示例：缩进错误\n# 计算学生的平均成绩\n\n\ndef calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n    average = total / count  # 缩进错误：多了额外空格，与其他语句缩进不一致\n    return average\n\n# 测试\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "summary": "本次共发现1个Bug，包含1个语法错误，已全部修复",
+    "original_code": "# 基础型示例：缩进错误\n# 计算学生的平均成绩\n\n\ndef calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n      average = total / count  # 缩进错误：多了额外空格，与其他语句缩进不一致\n    return average\n\n\n# 测试\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "code_name": "01_indentation",
+    "analyzed_at": "2026-06-23 15:30:00"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第8行",
+        "description": "缩进错误，多了一个空格",
+        "cause": "Python要求4个空格统一缩进，这里多了一个空格导致缩进不一致",
+        "fix_suggestion": "删除多余的缩进空格，改为标准4空格缩进"
+      }
+    ],
+    "fixed_code": "def calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n    average = total / count\n    return average\n\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "summary": "本次共发现1个Bug，包含1个语法错误，已全部修复",
+    "original_code": "# 基础型示例：缩进错误\n# 计算学生的平均成绩\n\n\ndef calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n      average = total / count  # 缩进错误：多了额外空格，与其他语句缩进不一致\n    return average\n\n\n# 测试\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "code_name": "01_indentation",
+    "analyzed_at": "2026-06-23 15:57:38"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第8行",
+        "description": "缩进错误，多了一个空格",
+        "cause": "Python要求4个空格统一缩进，这里多了一个空格导致缩进不一致",
+        "fix_suggestion": "删除多余的缩进空格，改为标准4空格缩进"
+      }
+    ],
+    "fixed_code": "def calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n    average = total / count\n    return average\n\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "summary": "本次共发现1个Bug，包含1个语法错误，已全部修复",
+    "original_code": "# 基础型示例：缩进错误\n# 计算学生的平均成绩\n\n\ndef calculate_average(scores):\n    total = sum(scores)\n    count = len(scores)\n      average = total / count  # 缩进错误：多了额外空格，与其他语句缩进不一致\n    return average\n\n\n# 测试\nscores = [85, 90, 78, 92, 88]\navg = calculate_average(scores)\nprint(f\"平均成绩: {avg}\")",
+    "code_name": "01_indentation",
+    "analyzed_at": "2026-06-23 16:11:17"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 5,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第3行",
+        "description": "冒号缺失",
+        "cause": "Python函数定义、条件判断等需要冒号来表示语句的开始",
+        "fix_suggestion": "在函数定义、条件判断等地方添加缺失的冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第4行",
+        "description": "冒号缺失",
+        "cause": "Python函数定义、条件判断等需要冒号来表示语句的开始",
+        "fix_suggestion": "在条件判断的地方添加缺失的冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第5行",
+        "description": "冒号缺失",
+        "cause": "Python函数定义、条件判断等需要冒号来表示语句的开始",
+        "fix_suggestion": "在条件判断的地方添加缺失的冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第6行",
+        "description": "冒号缺失",
+        "cause": "Python函数定义、条件判断等需要冒号来表示语句的开始",
+        "fix_suggestion": "在条件判断的地方添加缺失的冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第7行",
+        "description": "关键字else后缺少冒号",
+        "cause": "Python的else语句也需要冒号来表示语句的开始",
+        "fix_suggestion": "在关键字else后添加冒号"
+      }
+    ],
+    "fixed_code": "def grade_level(score):\n    if score >= 90:\n        return \"优秀\"\n    elif score >= 80:\n        return \"良好\"\n    elif score >= 60:\n        return \"及格\"\n    else:\n        return \"不及格\"\n\nprint(grade_level(85))",
+    "summary": "本次共发现5个Bug，全部为语法错误，已全部修复",
+    "original_code": "\"\"\"\n基础型示例 - 语法错误：冒号缺失\n判断成绩等级\n\"\"\"\ndef grade_level(score)\n    if score >= 90\n        return \"优秀\"\n    elif score >= 80\n        return \"良好\"\n    elif score >= 60\n        return \"及格\"\n    else\n        return \"不及格\"\n\nprint(grade_level(85))",
+    "code_name": "02_missing_colon",
+    "analyzed_at": "2026-06-23 16:12:09"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第8行",
+        "description": "缺少右括号",
+        "cause": "函数定义时，圆括号未闭合",
+        "fix_suggestion": "在半径平方的表达式后添加右括号"
+      }
+    ],
+    "fixed_code": "import math\n\ndef circle_area(radius):\n    area = math.pi * (radius ** 2)\n    return area\nradii = [1, 2, 3, 4, 5]\nfor r in radii:\n    print(f\"半径{r}的面积: {circle_area(r)}\")",
+    "summary": "本次共发现1个Bug，包含1个语法错误，已全部修复",
+    "original_code": "\"\"\"\n基础型示例 - 语法错误：括号不匹配\n计算圆的面积\n\"\"\"\nimport math\n\ndef circle_area(radius):\n    area = math.pi * (radius ** 2  # 缺少右括号\n    return area\n\nradii = [1, 2, 3, 4, 5]\nfor r in radii:\n    print(f\"半径{r}的面积: {circle_area(r)}\")",
+    "code_name": "03_bracket_mismatch",
+    "analyzed_at": "2026-06-23 16:12:29"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "逻辑错误",
+        "location": "第8行",
+        "description": "二分查找算法中right边界错误，应为len(arr) - 1",
+        "cause": "在二分查找中，right边界应该设置为len(arr) - 1，否则在数组长度为1时会导致越界访问",
+        "fix_suggestion": "将right的赋值改为len(arr) - 1"
+      }
+    ],
+    "fixed_code": "def binary_search(arr, target):\n    left = 0\n    right = len(arr) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n\narr = [1, 3, 5, 7, 9, 11, 13]\nprint(f\"查找7的位置: {binary_search(arr, 7)}\")\nprint(f\"查找13的位置: {binary_search(arr, 13)}\")",
+    "summary": "本次共发现1个Bug，包含1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n进阶型示例 - 逻辑错误：off-by-one（差一错误）\n二分查找算法\n\"\"\"\ndef binary_search(arr, target):\n    left = 0\n    right = len(arr)  # 逻辑错误：应为 len(arr) - 1\n    while left <= right:\n        mid = (left + right) // 2\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n    return -1\n\narr = [1, 3, 5, 7, 9, 11, 13]\nprint(f\"查找7的位置: {binary_search(arr, 7)}\")\nprint(f\"查找13的位置: {binary_search(arr, 13)}\")",
+    "code_name": "01_off_by_one",
+    "analyzed_at": "2026-06-23 16:12:54"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "逻辑错误",
+        "location": "第10行",
+        "description": "运算符错误，使用加法代替乘法",
+        "cause": "计算折扣时应该使用乘法来计算最终价格，而不是加法",
+        "fix_suggestion": "将加法改为乘法，即 final_price = price * discount"
+      }
+    ],
+    "fixed_code": "def calculate_discount(price, member_level):\n    if member_level == \"gold\":\n        discount = 0.8\n    elif member_level == \"silver\":\n        discount = 0.9\n    else:\n        discount = 1.0\n\n    final_price = price * discount  # 修复错误\n    return final_price\n\nprint(calculate_discount(100, \"gold\"))",
+    "summary": "本次共发现1个Bug，包含1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n进阶型示例 - 逻辑错误：运算符错误\n计算购物折扣，final_price 误用加法代替乘法\n\"\"\"\ndef calculate_discount(price, member_level):\n    if member_level == \"gold\":\n        discount = 0.8\n    elif member_level == \"silver\":\n        discount = 0.9\n    else:\n        discount = 1.0\n\n    final_price = price + discount  # 应为 price * discount\n    return final_price\n\nprint(calculate_discount(100, \"gold\"))",
+    "code_name": "02_wrong_operator",
+    "analyzed_at": "2026-06-23 16:13:18"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "逻辑错误",
+        "location": "第8行",
+        "description": "缺少 start 的递减导致死循环",
+        "cause": "在 while 循环中，缺少对 start 变量的递减操作，导致 start 始终大于 0，形成无限循环",
+        "fix_suggestion": "在 while 循环体内添加 start -= 1 语句，以递减 start 的值"
+      }
+    ],
+    "fixed_code": "def countdown(start):\n    while start > 0:\n        print(f\"倒计时: {start}\")\n        start -= 1\n    print(\"倒计时结束！\")\ncountdown(5)",
+    "summary": "本次共发现1个Bug，包含1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n进阶型示例 - 逻辑错误：死循环\n倒计时程序，缺少 start 的递减导致无限循环\n\"\"\"\ndef countdown(start):\n    while start > 0:\n        print(f\"倒计时: {start}\")\n        # 缺少 start -= 1，导致死循环\n    print(\"倒计时结束！\")\n\ncountdown(5)",
+    "code_name": "03_infinite_loop",
+    "analyzed_at": "2026-06-23 16:13:36"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 4,
+    "bugs": [
+      {
+        "category": "语法错误",
+        "location": "第7行",
+        "description": "缺少冒号",
+        "cause": "for循环语句需要冒号来结束循环头",
+        "fix_suggestion": "在for循环头后面添加冒号"
+      },
+      {
+        "category": "逻辑错误",
+        "location": "第12行",
+        "description": "off-by-one错误，应从0开始遍历",
+        "cause": "循环变量i从1开始，导致最后一个分数未被计算",
+        "fix_suggestion": "将range(1, len(scores) + 1)改为range(len(scores))"
+      },
+      {
+        "category": "语法错误",
+        "location": "第15行",
+        "description": "缺少冒号",
+        "cause": "if语句需要冒号来结束条件判断",
+        "fix_suggestion": "在if条件判断后面添加冒号"
+      },
+      {
+        "category": "语法错误",
+        "location": "第18行",
+        "description": "缺少冒号",
+        "cause": "elif和else语句同样需要冒号来结束条件判断",
+        "fix_suggestion": "在elif和else条件判断后面添加冒号"
+      }
+    ],
+    "fixed_code": "def process_grades(students):\n    results = []\n    for student in students:\n        name = student[\"name\"]\n        scores = student[\"scores\"]\n\n        total = 0\n        for i in range(len(scores)):\n            total += scores[i]\n\n        average = total / len(scores)\n\n        if average >= 90:\n            grade = \"优秀\"\n        elif average >= 80:\n            grade = \"良好\"\n        elif average >= 60:\n            grade = \"及格\"\n        else:\n            grade = \"不及格\"\n\n        results.append({\"name\": name, \"average\": average, \"grade\": grade})\n\n    return results\n\nstudents = [\n    {\"name\": \"张三\", \"scores\": [85, 90, 78]},\n    {\"name\": \"李四\", \"scores\": [92, 88, 95]},\n    {\"name\": \"王五\", \"scores\": [55, 60, 58]},\n]\n\nfor r in process_grades(students):\n    print(f \"{r[\\'name\\']}: 平均分{r[\\'average\\']:\\.1f}, 等级{r[\\'grade\\']}\")",
+    "summary": "本次共发现4个Bug，包含3个语法错误和1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n综合型示例 - 多Bug代码\n学生成绩管理系统，包含语法错误、逻辑错误、运行异常\n\"\"\"\ndef process_grades(students):\n    results = []\n    for student in students\n        name = student[\"name\"]\n        scores = student[\"scores\"]\n\n        # 逻辑错误：off-by-one，应从0开始遍历\n        total = 0\n        for i in range(1, len(scores) + 1):\n            total += scores[i]\n\n        average = total / len(scores)\n\n        # 语法错误：缺少冒号\n        if average >= 90\n            grade = \"优秀\"\n        elif average >= 80:\n            grade = \"良好\"\n        elif average >= 60\n            grade = \"及格\"\n        else:\n            grade = \"不及格\"\n\n        results.append({\"name\": name, \"average\": average, \"grade\": grade})\n\n    return results\n\n\nstudents = [\n    {\"name\": \"张三\", \"scores\": [85, 90, 78]},\n    {\"name\": \"李四\", \"scores\": [92, 88, 95]},\n    {\"name\": \"王五\", \"scores\": [55, 60, 58]},\n]\n\nfor r in process_grades(students):\n    print(f\"{r['name']}: 平均分{r['average']:.1f}, 等级{r['grade']}\")",
+    "code_name": "01_student_grade",
+    "analyzed_at": "2026-06-23 16:14:30"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 4,
+    "bugs": [
+      {
+        "category": "运行异常",
+        "location": "第8行",
+        "description": "文件未使用 with 语句打开，存在文件未正确关闭的风险",
+        "cause": "未使用 with 语句可能导致文件打开后未关闭，引发资源泄露",
+        "fix_suggestion": "使用 with 语句自动管理文件资源"
+      },
+      {
+        "category": "语法错误",
+        "location": "第12行",
+        "description": "缺少冒号",
+        "cause": "Python 语法要求循环和条件判断后必须跟冒号",
+        "fix_suggestion": "在 if 语句后添加冒号"
+      },
+      {
+        "category": "逻辑错误",
+        "location": "第15-16行",
+        "description": "索引越界，range 函数的起始值应为0",
+        "cause": "range 函数的索引从0开始，这里从1开始导致索引越界",
+        "fix_suggestion": "将 range 函数的起始值改为0"
+      },
+      {
+        "category": "逻辑错误",
+        "location": "第15-16行",
+        "description": "逻辑错误：off-by-one，索引从1开始导致越界",
+        "cause": "循环索引从1开始，而列表索引从0开始，导致越界",
+        "fix_suggestion": "将循环索引从1改为0"
+      }
+    ],
+    "fixed_code": "def process_file(filename):\n    with open(filename, \"r\") as file:\n        content = file.read()\n\n        lines = content.split(\"\\n\")\n        words = content.split()\n        chars = len(content)\n\n        max_line = \"\"\n        for line in lines:\n            if len(line) > len(max_line):\n                max_line = line\n\n        keywords = [\\\"error\\\", \\\"warning\\\", \\\"info\\\"]\n        found = {}\n        for i in range(len(keywords)):\n            keyword = keywords[i]\n            count = content.lower().count(keyword)\n            found[keyword] = count\n\n    return {\n        \"lines\": len(lines),\n        \"words\": len(words),\n        \"chars\": chars,\n        \"max_line\": max_line,\n        \"keywords\": found,\n    }\n\nresult = process_file(\"test.txt\")\nprint(result)",
+    "summary": "本次共发现4个Bug，包含1个运行异常、2个语法错误和1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n综合型示例 - 多Bug代码\n文件内容处理器，包含语法错误、运行异常、资源管理问题\n\"\"\"\ndef process_file(filename):\n    # 运行异常风险：文件不存在时未处理，未使用 with 语句\n    file = open(filename, \"r\")\n    content = file.read()\n\n    lines = content.split(\"\\n\")\n    words = content.split()\n    chars = len(content)\n\n    # 语法错误：缺少冒号\n    max_line = \"\"\n    for line in lines:\n        if len(line) > len(max_line)\n            max_line = line\n\n    # 逻辑错误：off-by-one，索引从1开始导致越界\n    keywords = [\"error\", \"warning\", \"info\"]\n    found = {}\n    for i in range(1, len(keywords) + 1):\n        keyword = keywords[i]\n        count = content.lower().count(keyword)\n        found[keyword] = count\n\n    file.close()  # 如果前面出错，这行不会执行\n\n    return {\n        \"lines\": len(lines),\n        \"words\": len(words),\n        \"chars\": chars,\n        \"max_line\": max_line,\n        \"keywords\": found,\n    }\n\n\nresult = process_file(\"test.txt\")\nprint(result)",
+    "code_name": "02_file_processor",
+    "analyzed_at": "2026-06-23 16:15:19"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 1,
+    "bugs": [
+      {
+        "category": "逻辑错误",
+        "location": "第9行",
+        "description": "缺少 start 的递减导致死循环",
+        "cause": "在while循环中，缺少了递减操作start -= 1，导致start的值始终大于0，从而形成死循环",
+        "fix_suggestion": "在while循环体内添加start -= 1语句，以递减start的值"
+      }
+    ],
+    "fixed_code": "def countdown(start):\n    while start > 0:\n        print(f\"倒计时: {start}\")\n        start -= 1\n    print(\"倒计时结束！\")\ncountdown(5)",
+    "summary": "本次共发现1个Bug，包含1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n进阶型示例 - 逻辑错误：死循环\n倒计时程序，缺少 start 的递减导致无限循环\n\"\"\"\ndef countdown(start):\n    while start > 0:\n        print(f\"倒计时: {start}\")\n        # 缺少 start -= 1，导致死循环\n    print(\"倒计时结束！\")\n\ncountdown(5)",
+    "code_name": "03_infinite_loop",
+    "analyzed_at": "2026-06-23 16:18:32"
+  },
+  {
+    "has_bugs": true,
+    "bug_count": 0,
+    "bugs": [],
+    "fixed_code": "def process_grades(students):\\n    results = []\\n    for student in students:\\n        name = student[\\\"name\\\"]\\n        scores = student[\\\"scores\\\"]\\n\\n        total = 0\\n        for i in range(len(scores)):\\n            total += scores[i]\\n\\n        average = total / len(scores)\\n\\n        if average >= 90:\\n            grade = \\\"优秀\\\"\\n        elif average >= 80:\\n            grade = \\\"良好\\\"\\n        elif average >= 60:\\n            grade = \\\"及格\\\"\\n        else:\\n            grade = \\\"不及格\\\"\\n\\n        results.append({\\\"name\\\": name, \\\"average\\\": average, \\\"grade\\\": grade})\\n\\n    return results\\n\\nstudents = [\\n    {\\\"name\\\": \\\"张三\\\", \\\"scores\\\": [85, 90, 78]},\\n    {\\\"name\\\": \\\"李四\\\", \\\"scores\\\": [92, 88, 95]},\\n    {\\\"name\\\": \\\"王五\\\", \\\"scores\\\": [55, 60, 58]},\\n]\\n\\nfor r in process_grades(students):\\n    print(f \\\"{r[\\'name\\']}: 平均分{r[\\'average\\']:.1f}, 等级{r[\\'grade\\']}\\\")",
+    "summary": "本次共发现3个Bug，包含2个语法错误和1个逻辑错误，已全部修复",
+    "original_code": "\"\"\"\n综合型示例 - 多Bug代码\n学生成绩管理系统，包含语法错误、逻辑错误、运行异常\n\"\"\"\ndef process_grades(students):\n    results = []\n    for student in students\n        name = student[\"name\"]\n        scores = student[\"scores\"]\n\n        # 逻辑错误：off-by-one，应从0开始遍历\n        total = 0\n        for i in range(1, len(scores) + 1):\n            total += scores[i]\n\n        average = total / len(scores)\n\n        # 语法错误：缺少冒号\n        if average >= 90\n            grade = \"优秀\"\n        elif average >= 80:\n            grade = \"良好\"\n        elif average >= 60\n            grade = \"及格\"\n        else:\n            grade = \"不及格\"\n\n        results.append({\"name\": name, \"average\": average, \"grade\": grade})\n\n    return results\n\n\nstudents = [\n    {\"name\": \"张三\", \"scores\": [85, 90, 78]},\n    {\"name\": \"李四\", \"scores\": [92, 88, 95]},\n    {\"name\": \"王五\", \"scores\": [55, 60, 58]},\n]\n\nfor r in process_grades(students):\n    print(f\"{r['name']}: 平均分{r['average']:.1f}, 等级{r['grade']}\")",
+    "code_name": "01_student_grade",
+    "analyzed_at": "2026-06-23 16:19:46"
+  }
+]
